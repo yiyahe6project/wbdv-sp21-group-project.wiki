@@ -18,13 +18,13 @@ Details result:
 the search result displays the cocktail image, cocktail category, instructions and ingredients
 
 Example of a query: 
-![](https://photos.google.com/photo/AF1QipMNwPRpveLerj5HpPrYkCtiRWQZTG_mfi6xXR4p)
+![search page](https://photos.google.com/photo/AF1QipMNwPRpveLerj5HpPrYkCtiRWQZTG_mfi6xXR4p)
 
 Result to expect: 
 Display a list of cocktails that are relevant to the search keyword. Click each one of the search results the detail of that cocktail is displayed.
 
-![](https://photos.google.com/photo/AF1QipPLKBd_NDIIe9hb-XKdWNwmRVv1WWPfbeqMAj0N)
-![](https://photos.google.com/photo/AF1QipO_fcHXjpGCjRW05E36WzVTFBq4YZBgySX2XHBI)
+![search result](https://photos.google.com/photo/AF1QipPLKBd_NDIIe9hb-XKdWNwmRVv1WWPfbeqMAj0N)
+![cocktail details](https://photos.google.com/photo/AF1QipO_fcHXjpGCjRW05E36WzVTFBq4YZBgySX2XHBI)
 
 Links to prototype host on heroku：
 Java server: https://young-journey-62770.herokuapp.com/
