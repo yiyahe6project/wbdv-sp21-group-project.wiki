@@ -3,11 +3,11 @@
 ## PROTOTYPE
 
 API 1: Search cocktail by name
-https://www.thecocktaildb.com/api/json/v1/1/search.php?s=<name>
+`https://www.thecocktaildb.com/api/json/v1/1/search.php?s=<name>`
 
 
 API 2: Look up cocktail details by ID
-https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=<id>
+`https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=<id>`
 
 Description of API 2: This api is used to 
 Search Criteria: 
