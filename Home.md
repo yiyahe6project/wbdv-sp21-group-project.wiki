@@ -3,16 +3,16 @@
 ## PROTOTYPE
 
 API 1: Search cocktail by name
-https://www.thecocktaildb.com/api/json/v1/1/search.php?s=margarita
+https://www.thecocktaildb.com/api/json/v1/1/search.php?s=<name>
+
 
 API 2: Look up cocktail details by ID
-https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=11007
+https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=<id>
 
 Description of API 2: This api is used to 
 Search Criteria: 
-Criteria 1: search by using Cocktail’s name
+Type the full name or partial name of a cocktail in the search box. After hitting the search button, you will be displayed a list of cocktails as your search results. Click the one you are interested in to get more details.
 
-Criteria 2: search by using cokctail’s ID
 
 Details result:
 the search result displays the cocktail image, cocktail category, instructions and ingredients
