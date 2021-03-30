@@ -8,7 +8,7 @@ eg. [https://www.thecocktaildb.com/api/json/v1/1/search.php?s=margarita](https:/
 
 ### API 2: Look up cocktail details by ID
 `https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=<id>`\
-eg. [https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=1100](https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=1100)
+eg. [https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=11007](https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=11007)
 
 ### Search Criteria:
 Type the full name or partial name of a cocktail in the search box. After hitting the search button, you will be displayed a list of cocktails as your search results. Click the one you are interested in to get more details.
